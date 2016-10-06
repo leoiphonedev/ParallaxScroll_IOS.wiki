@@ -2,4 +2,4 @@ Welcome to the ParallaxScroll_IOS wiki!
 
 For use instructions visit below link
 
-http://www.amaniphoneblog.com/2016/04/How-to-create-parallax-scrolling-effect-in-ios-sdk.html
+http://www.iostutorialjunction.com/2016/04/How-to-create-parallax-scrolling-effect-in-ios-sdk.html
